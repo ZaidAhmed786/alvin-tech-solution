@@ -5,7 +5,7 @@
  * Released under the MIT license
  *
  * Retina.js is an open source script that makes it easy to serve
- * high-reSolutions images to devices with retina displays.
+ * high-reSolution images to devices with retina displays.
  */
 'use strict';
 
